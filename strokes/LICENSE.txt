@@ -1,0 +1,18 @@
+Dados de ordem dos traços usados pelo app Raízes
+================================================
+
+Kanji (arquivos com código >= 19968)
+  Fonte: hanzi-writer-data-jp (https://github.com/chanind/hanzi-writer-data-jp),
+  derivado de Make Me a Hanzi (https://github.com/skishore/makemeahanzi) e
+  animCJK (https://github.com/parsimonhi/animCJK).
+  Licenças: Arphic Public License (fontes Arphic) e GNU LGPL v3 ou posterior (animCJK).
+
+Hiragana e katakana (arquivos com código entre 12353 e 12538)
+  Fonte: animCJK, pasta svgsJaKana (https://github.com/parsimonhi/animCJK),
+  Copyright FM-SH. Convertido para o formato do Hanzi Writer (eixo y invertido).
+  Licença: GNU Lesser General Public License v3 ou posterior.
+
+Os arquivos podem ser redistribuídos e modificados nos termos dessas licenças.
+Textos das licenças:
+  https://www.gnu.org/licenses/lgpl-3.0.txt
+  https://ftp.gnu.org/non-gnu/chinese-fonts-truetype/LICENSE
